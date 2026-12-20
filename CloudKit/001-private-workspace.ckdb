@@ -1,0 +1,11 @@
+DEFINE SCHEMA
+
+    // These record types are used in a private custom record zone.
+    RECORD TYPE KindredlyWorkspace (
+        document ASSET,
+        revision STRING
+    );
+
+    RECORD TYPE KindredlyMedia (
+        attachment ASSET
+    );

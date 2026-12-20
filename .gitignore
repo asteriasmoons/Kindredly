@@ -1,0 +1,14 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+_before_supabase/
+*.xcuserstate
+
+# Supabase CLI state and secrets
+supabase/.temp/
+supabase/.branches/
+.env
+.env.*
+!.env.example
+
+node_modules/

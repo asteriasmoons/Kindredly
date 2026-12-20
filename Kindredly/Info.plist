@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Kindredly uses your microphone when you choose to speak in a voice room or on a stage.</string>
+	<key>KindredlySupabaseURL</key>
+	<string>https://bjidtqoqoujvxqmqlrsj.supabase.co</string>
+	<key>KindredlySupabasePublishableKey</key>
+	<string>sb_publishable_PMdecxWlEiPU-0f8jWJeJQ_teWIJWIN</string>
+	<key>KindredlyAudioRoomURL</key>
+	<string></string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>im.lystaria.Kindredly</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>kindredly</string>
+			</array>
+		</dict>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+</dict>
+</plist>
